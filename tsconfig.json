@@ -1,10 +1,7 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "lib": [
-      "esnext",
-      "dom"
-    ],
+    "lib": ["esnext", "dom"],
     "module": "ESNext",
     "moduleResolution": "bundler",
     "jsx": "react-jsx",
@@ -29,19 +26,16 @@
     ],
     "baseUrl": ".",
     "paths": {
-      "@/*": [
-        "./*"
-      ]
+      "@app/user/features/public-berth-owner-info": ["libs/user/features/public-berth-owner-info/src/index.ts"],
+      "@app/user/features/user-info-layout": ["libs/user/features/user-info-layout/src/index.ts"],
+      "@app/user/features/reviews-list-view": ["libs/user/features/reviews-list-view/src/index.ts"],
+      "@app/user/features/berth-card": ["libs/user/features/berth-card/src/index.ts"],
+      "@app/data-access/api": ["libs/data-access/api/src/index.ts"],
+      "@app/data-access/store": ["libs/data-access/store/src/index.ts"],
+      "@app/ui/ui-kit": ["libs/ui/ui-kit/src/index.ts"],
+      "@app/utils/format": ["libs/utils/format/src/index.ts"]
     }
   },
-  "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts"
-  ],
-  "exclude": [
-    "node_modules"
-  ]
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts"],
+  "exclude": ["node_modules"]
 }

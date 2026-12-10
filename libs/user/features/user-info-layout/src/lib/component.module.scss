@@ -1,0 +1,39 @@
+.layout {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.layout_disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.layout__row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.layout__sidebar,
+.layout__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.layout__back {
+  align-self: flex-start;
+}
+
+@media (max-width: 900px) {
+  .layout__row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

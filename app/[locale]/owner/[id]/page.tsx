@@ -1,17 +1,17 @@
 import { redirect } from 'next/navigation';
 import { ReactElement } from 'react';
-import { apiConfig } from '@/api/config';
 import {
+  apiConfig,
   fetchBerths,
   fetchUser,
   fetchUserReviews,
   getBerthOwnerBerthsParams,
   getBerthOwnerReviewsParams,
-  PlainData
-} from '@/api/fetch';
-import { BerthPaginationRequest } from '@/api/models/pagination';
-import { PublicBerthOwnerInfo } from '@/features/berth-owner-info';
-import { redirect as redirectWithLocale } from '@/i18n/navigation';
+  PlainData,
+  BerthPaginationRequest
+} from '@app/data-access/api';
+import { PublicBerthOwnerInfo } from '@app/user/features/public-berth-owner-info';
+import { redirect as redirectWithLocale } from '../../../../i18n/navigation';
 
 interface BerthOwnerPageProps {
   params: Promise<{ id: string }>;

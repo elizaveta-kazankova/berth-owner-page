@@ -3,7 +3,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PropsWithChildren, ReactElement } from 'react';
-import { routing } from '@/i18n/routing';
+import { routing } from '../../i18n/routing';
 import { Providers } from '../providers';
 import '../globals.scss';
 

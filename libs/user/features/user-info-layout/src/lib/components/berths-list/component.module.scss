@@ -1,0 +1,29 @@
+.berthslist {
+  display: flex;
+  flex-direction: column;
+}
+
+.berthslist__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  transition: opacity 0.15s ease;
+
+  &[data-fetching] {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+.berthslist__placeholder {
+  grid-column: 1 / -1;
+  padding: 24px 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 900px) {
+  .berthslist__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

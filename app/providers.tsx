@@ -3,7 +3,7 @@
 import { setupListeners } from '@reduxjs/toolkit/query';
 import { PropsWithChildren, ReactElement, useEffect, useRef } from 'react';
 import { Provider } from 'react-redux';
-import { AppStore, createStore } from '@/store';
+import { AppStore, createStore } from '@app/data-access/store';
 
 /**
  * The store is created per provider instance rather than as a module singleton, so server

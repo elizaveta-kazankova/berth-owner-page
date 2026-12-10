@@ -1,0 +1,11 @@
+.listwrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: opacity 0.15s ease;
+}
+
+.listwrapper_loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
