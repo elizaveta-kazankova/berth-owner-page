@@ -1,0 +1,42 @@
+{
+  "app": {
+    "METADATA": {
+      "TEXT_TITLE": "Propriétaire de place",
+      "TEXT_DESCRIPTION": "Profil public d'un propriétaire de place : places, évaluation et avis."
+    }
+  },
+  "user": {
+    "INFO": {
+      "BUTTON_BACK": "Retour",
+      "BUTTON_CONTACT": "Contacter",
+      "TEXT_BERTHS": "Places",
+      "TEXT_BERTHS_PLACEHOLDER": "Cet utilisateur n'a pas de places",
+      "TEXT_REVIEWS": "Avis",
+      "TEXT_REVIEWS_COUNT": "{count, plural, =1 {1 avis} other {# avis}}",
+      "TEXT_REVIEWS_PLACEHOLDER": "Cet utilisateur n'a pas d'avis"
+    }
+  },
+  "web-shared": {
+    "REVIEWS_LIST_VIEW": {
+      "TEXT_REVIEWS": "{count, plural, =1 {# review} other {# reviews}}",
+      "TEXT_SORT": "Trier"
+    }
+  },
+  "shared": {
+    "SHARED": {
+      "REVIEW_SORTING_OPTIONS": {
+        "TEXT_LATEST": "Dernières nouvelles",
+        "TEXT_POSITIVE_FIRST": "Positif en premier",
+        "TEXT_NEGATIVE_FIRST": "Négatif en premier"
+      }
+    }
+  },
+  "berth": {
+    "LIST_ITEM": {
+      "TEXT_MARINA": "Marina",
+      "TEXT_UNAVAILABLE": "Pas encore disponible à la réservation",
+      "TEXT_PER_DAY": "/jour",
+      "TEXT_PER_NIGHT": "/nuit"
+    }
+  }
+}

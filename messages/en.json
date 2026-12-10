@@ -1,0 +1,42 @@
+{
+  "app": {
+    "METADATA": {
+      "TEXT_TITLE": "Berth owner",
+      "TEXT_DESCRIPTION": "Public profile of a berth owner: berths, rating and reviews."
+    }
+  },
+  "user": {
+    "INFO": {
+      "BUTTON_BACK": "Back",
+      "BUTTON_CONTACT": "Contact",
+      "TEXT_BERTHS": "Berths",
+      "TEXT_BERTHS_PLACEHOLDER": "This user doesn't have berths",
+      "TEXT_REVIEWS": "Reviews",
+      "TEXT_REVIEWS_COUNT": "{count, plural, =1 {1 review} other {# reviews}}",
+      "TEXT_REVIEWS_PLACEHOLDER": "This user doesn't have reviews"
+    }
+  },
+  "web-shared": {
+    "REVIEWS_LIST_VIEW": {
+      "TEXT_REVIEWS": "{count, plural, =1 {# review} other {# reviews}}",
+      "TEXT_SORT": "Sort"
+    }
+  },
+  "shared": {
+    "SHARED": {
+      "REVIEW_SORTING_OPTIONS": {
+        "TEXT_LATEST": "Latest",
+        "TEXT_POSITIVE_FIRST": "Positive first",
+        "TEXT_NEGATIVE_FIRST": "Negative first"
+      }
+    }
+  },
+  "berth": {
+    "LIST_ITEM": {
+      "TEXT_MARINA": "Marina",
+      "TEXT_UNAVAILABLE": "Not yet available for booking",
+      "TEXT_PER_DAY": "/day",
+      "TEXT_PER_NIGHT": "/night"
+    }
+  }
+}

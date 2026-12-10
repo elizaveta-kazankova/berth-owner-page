@@ -1,0 +1,35 @@
+:root {
+  --color-primary: #1a6afc;
+  --color-accent: #ffb400;
+  --color-text: #1b1d22;
+  --color-text-secondary: #8f99b2;
+  --color-border: #ecf0f6;
+  --color-surface: #f6f6fa;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
