@@ -15,13 +15,13 @@ An anonymized, production-derived example of a public berth owner profile page b
 
 ## Tech stack
 
-| Area | Tools |
-| --- | --- |
-| Framework | Next.js 16 (App Router, Turbopack), React 19 |
-| State | Redux Toolkit Query, React Redux |
-| Data | axios + axios-observable (RxJS), class-transformer |
-| i18n | next-intl |
-| Styling | SCSS Modules |
+| Area      | Tools                                              |
+| --------- | -------------------------------------------------- |
+| Framework | Next.js 16 (App Router, Turbopack), React 19       |
+| State     | Redux Toolkit Query, React Redux                   |
+| Data      | axios + axios-observable (RxJS), class-transformer |
+| i18n      | next-intl                                          |
+| Styling   | SCSS Modules                                       |
 
 ## Code highlights
 
@@ -29,3 +29,10 @@ An anonymized, production-derived example of a public berth owner profile page b
 - [`libs/user/features/public-berth-owner-info/src/lib/component.tsx`](libs/user/features/public-berth-owner-info/src/lib/component.tsx) — the server/client boundary: hydrates the prefetched payload and keeps using it until RTK Query has a cache entry of its own.
 - [`libs/user/features/user-info-layout/src/lib/hooks/use-reviews.ts`](libs/user/features/user-info-layout/src/lib/hooks/use-reviews.ts) — custom hook holding the state of a paginated, filterable collection; filters and page live in one object, and a new sort order resets to page 1.
 - [`libs/data-access/api/src/entity-api.ts`](libs/data-access/api/src/entity-api.ts) — the `createEntityApi` factory behind `berthApi` and `userReviewApi`: one paginated `search` endpoint per entity, class-transformer response mapping, cache tags from the returned ids.
+
+## Scripts
+
+- [`scripts/eas-build-pre-install.mjs`](scripts/eas-build-pre-install.mjs) — copies `dependencies` and `devDependencies` from the workspace manifest into the app manifest, because EAS Build installs dependencies in the application directory rather than at the monorepo root.
+- [`scripts/eas-build-post-install.mjs`](scripts/eas-build-post-install.mjs) — links the workspace `node_modules` to the freshly installed project one, so both resolution roots see the same packages.
+
+Both come from the source workspace and are **not wired up here**: this project has a single root `package.json`, no Expo app and no EAS configuration, so there is no workspace/project split for them to operate on. They are kept as examples of build-time Node scripts, and each header comment states its purpose and status.
